@@ -1,0 +1,25 @@
+# Secrets
+.env
+config.php
+!config.example.php
+
+# Uploaded user files
+uploads/*
+!uploads/.gitkeep
+
+# Project guide (local only)
+project-guide.html
+
+# Docs folder (local only)
+docs/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+*.cache
+.wasmer/
